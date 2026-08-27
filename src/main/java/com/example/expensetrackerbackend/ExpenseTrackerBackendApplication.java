@@ -7,7 +7,10 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class ExpenseTrackerBackendApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(ExpenseTrackerBackendApplication.class, args);
-    }
 
+        SpringApplication.run(
+                ExpenseTrackerBackendApplication.class,
+                args
+        );
+    }
 }
